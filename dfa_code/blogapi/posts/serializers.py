@@ -2,7 +2,7 @@ from rest_framework import serializers
 
 from django.contrib.auth import get_user_model
 
-from .models import Post
+from .models import Posts
 
 
 class PostSerializer(serializers.ModelSerializer):
@@ -18,4 +18,4 @@ class PostSerializer(serializers.ModelSerializer):
             "body",
             "created_at",
         )
-        model = Post
+        model = Posts
